@@ -616,7 +616,6 @@ This application is a demonstration project and is not intended to be exposed pu
 - Server-side pagination is not implemented.
 - Intended for modest issue volumes.
 - The application runs locally and is not publicly deployed.
-- Full manual regression testing after the final validation changes remains to be verified.
 - Backend validation and API workflow tests passed following the dependency changes.
 
 ## Future Enhancements
